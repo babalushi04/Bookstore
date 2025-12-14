@@ -1,0 +1,86 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    scroll-behavior: smooth;
+}
+
+a {
+    text-decoration: none;
+}
+
+header {
+    background-color: rgba(102, 69, 28, 0.87);
+
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 96px;
+    gap: 16px;
+}
+
+.header-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+body {
+    background-color: rgba(102, 69, 28, 0.87);
+}
+
+main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 80px;
+    color: aliceblue;
+    background-image: url(./assets/pics/Bibliothek.jpg);
+}
+
+.show-book {
+    height: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: solid 2px rgb(92, 162, 192);
+}
+.buchcover {
+    height: 180px;
+}
+
+footer {
+    background-color: rgba(102, 69, 28, 0.87);
+    color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 96px;
+    margin-top: 48px;
+}
+@media (max-width: 1024px) {
+    main {
+        padding: 64px;
+    }
+}
+
+@media  (max-width: 768px) {
+    main {
+        padding: 24px;
+    }
+    book-container {
+        gap: 24px;
+    }
+}
+
+@media (max-width: 480px) {
+    main {
+        padding: 12px;
+    }
+    book-container {
+        gap: 12px;
+    }
+
+}

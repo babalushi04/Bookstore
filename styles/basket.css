@@ -1,0 +1,129 @@
+.book-template {
+    height: 624px;
+    width: 360px;
+    background-color: rgba(102, 69, 28, 0.87);
+    margin-bottom: 48px;
+    border-radius: 8px;
+}
+
+.book-title {
+    height: 64px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom: solid 2px rgb(92, 162, 192);
+}
+
+.book-image {
+    height: 160px;
+}
+
+.price-and-likes {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    margin: 8px;
+}
+
+.book-info-box {
+    border-bottom: solid 2px rgb(92, 162, 192);
+}
+
+.book-infos {
+    margin: 8px;
+}
+
+.comments-box {
+    height: 160px;
+    margin: 8px;
+}
+
+.comments-html {
+    display: flex;
+    flex-direction: row;
+    gap: 12px;
+    margin-bottom: 12px;
+}
+
+.comments-html-box {
+    height: 120px;
+    width: 100%;
+    overflow-y: scroll;
+    padding: 8px;
+    display: flex;
+    flex-direction: column;
+}
+
+.comment-name {
+    min-width: 124px;
+    font-weight: bold;
+}
+
+.comment-text {
+    flex: 1;
+}
+
+.comment_input {
+    margin-top: 8px;
+    width: 264px;
+    height: 28px;
+    border-radius: 4px;
+}
+
+.comments-html-box::-webkit-scrollbar {
+    width: 8px;
+}
+
+.comments-html-box::-webkit-scrollbar-track {
+    background: rgb(5, 23, 35);
+    border-radius: 4px;
+}
+
+.comments-html-box::-webkit-scrollbar-thumb {
+    background: rgb(113, 192, 222);
+    border-radius: 4px;
+}
+
+.comments-html-box::-webkit-scrollbar-thumb:hover {
+    background: rgb(135, 205, 235);
+}
+
+.write-send-comment {
+    height: 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 16px;
+}
+
+.send_comment_button {
+    height: 24px;
+}
+
+.send_comment_button:hover {
+    height: 32px;
+}
+
+.book-price {
+    color: red;
+    font-size: 32px;
+}
+
+input[type=text] {
+    background-color: rgb(40 51 55);
+    border: none;
+    border-bottom: 1px solid rgb(16 48 59);
+    color: white;
+}
+
+.like-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.heart {
+    height: 24px;
+    cursor: pointer;
+}
